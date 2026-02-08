@@ -11,12 +11,11 @@ to survive long-term evolution.
 ## 🚀 Featured Projects
 
 ### 🔹 AgentBox
-**Containerized environment for running AI coding agents safely and reproducibly**
+**Run AI coding agents in isolated containers with access only to your workspace**
 
-- Docker-based isolation for AI agents
-- CLI-first workflow
-- Designed for Claude / agent execution
+- Docker-based isolation — agents can't touch your host system
 - Git worktrees, tmux/byobu, SSH-friendly
+- CLI-first workflow, designed for Claude Code and similar agents
 - Focus on safety, reproducibility, and developer experience
 
 ➡️ https://github.com/vojtabiberle/agentbox
@@ -24,17 +23,14 @@ to survive long-term evolution.
 ---
 
 ### 🔹 ccbot (heavily modified fork)
-**AI coding assistant – fork with major architectural & UX improvements**
+**Telegram ↔ tmux bridge for Claude Code: 1 topic = 1 window = 1 session**
 
-This is a fork of ccbot that I’ve **massively improved** based on real-world usage.
+A substantially rewritten fork driven by daily use — not a cosmetic diff.
 
-Focus areas:
-- Better CLI ergonomics
-- More predictable agent workflows
-- Cleaner internal structure
+- Telegram bot as the interface for Claude Code sessions
+- Each conversation topic maps to a tmux window and agent session
+- Cleaner internal structure, more predictable agent workflows
 - Practical fixes over experimental features
-
-This is not a cosmetic fork — it’s a **substantial rewrite driven by daily use**.
 
 ➡️ https://github.com/vojtabiberle/ccbot
 
@@ -53,7 +49,33 @@ a functional platform.
 
 Maintained, but not my primary focus.
 
-➡️ https://github.com/bareapi/bareapi
+➡️ https://github.com/vojtabiberle/bareapi
+
+### 🔹 Taskfile
+**Simple task runner in Bash for all projects around the world**
+
+A minimal, portable task runner — just Bash, no dependencies. Define project tasks in a `Taskfile` and run them anywhere.
+
+➡️ https://github.com/vojtabiberle/Taskfile
+
+### 🔹 maker
+**Bunch of tools for easy Docker development**
+
+Makefile-based tooling for local Docker workflows — spin up, tear down, and manage dev environments without friction.
+
+➡️ https://github.com/vojtabiberle/maker
+
+### 🔹 docker-images
+**Opinionated Docker images built the way I use Docker**
+
+Alpine-based images for PHP/Apache, MariaDB, Laravel, and more — small, predictable, and production-oriented.
+
+➡️ https://github.com/vojtabiberle/docker-images
+
+### 🔹 web-archive-downloader
+**Download snapshots from the Wayback Machine**
+
+➡️ https://github.com/vojtabiberle/web-archive-downloader
 
 ---
 
@@ -64,6 +86,7 @@ Maintained, but not my primary focus.
 - CLI-first developer experience
 - Reproducibility over click-ops
 - Practical AI tooling (not hype)
+- Self-hosting & homelab (Proxmox, Docker, GitOps)
 - Open-source with long-term vision
 
 ---
@@ -87,10 +110,11 @@ Maintained, but not my primary focus.
 
 ## 📌 Current Focus
 
-- Agent orchestration & MCP tooling
-- Safe execution environments for AI tools
-- Schema evolution & migrations
-- CLI tooling & developer ergonomics
+- **AgentBox** — safe, containerized execution for AI coding agents
+- **ccbot** — Telegram-driven interface for Claude Code sessions
+- MCP tooling & agent orchestration
+- Proxmox homelab — self-hosted infra for dev and AI workloads
+- Schema evolution & CLI developer ergonomics
 
 ---
 
@@ -106,7 +130,5 @@ PRs and discussions welcome — especially around DX, tooling, and architecture.
 
 ## ⚠️ Notes
 
-- Most repositories are real-world tools, not tutorials
-- Some projects are experimental or evolving
-- If something looks unfinished — it probably is 🙂
+These are real-world tools, not tutorials. Some projects are experimental or evolving.
 
