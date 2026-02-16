@@ -72,6 +72,13 @@ Alpine-based images for PHP/Apache, MariaDB, Laravel, and more — small, predic
 
 ➡️ https://github.com/vojtabiberle/docker-images
 
+### 🔹 git-wt
+**Git worktree helper — create, navigate, and manage worktrees from a single command**
+
+A Bash utility that wraps `git worktree` with automatic directory switching, configurable setup commands, and smart branch detection. One command to create a worktree and cd into it.
+
+➡️ https://github.com/vojtabiberle/git-wt
+
 ### 🔹 web-archive-downloader
 **Download snapshots from the Wayback Machine**
 
