@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Vojta Biberle
 
-Senior software engineer and system architect focused on **backend platforms**,  
-**schema-driven systems**, and **AI developer tooling**.
+Senior software engineer and system architect focused on **backend platforms**,
+**data integrations**, and **agentic engineering**.
 
 I build tools I want to use myself — mostly **CLI-first**, reproducible, and designed
 to survive long-term evolution.
@@ -13,129 +13,101 @@ to survive long-term evolution.
 ### 🔹 AgentBox
 **Run AI coding agents in isolated containers with access only to your workspace**
 
-- Docker-based isolation — agents can't touch your host system
+- Podman/Docker-based isolation — agents can't touch your host system
 - Git worktrees, tmux/byobu, SSH-friendly
-- CLI-first workflow, designed for Claude Code and similar agents
+- CLI-first workflow, designed for Claude Code, OpenCode, and similar agents
 - Focus on safety, reproducibility, and developer experience
 
 ➡️ https://github.com/vojtabiberle/agentbox
 
 ---
 
-### 🔹 ccbot (heavily modified fork)
-**Telegram ↔ tmux bridge for Claude Code: 1 topic = 1 window = 1 session**
+### 🔹 coding-worker
+**Shared MCP coding worker backed by OpenCode**
 
-A substantially rewritten fork driven by daily use — not a cosmetic diff.
+- Dedicated worker for implementation, codebase exploration, diagnosis, verification, and independent code review
+- Separates coding and review steps across isolated environments and models
 
-- Telegram bot as the interface for Claude Code sessions
-- Each conversation topic maps to a tmux window and agent session
-- Cleaner internal structure, more predictable agent workflows
-- Practical fixes over experimental features
-
-➡️ https://github.com/vojtabiberle/ccbot
+➡️ https://github.com/vojtabiberle/coding-worker
 
 ---
 
-## 🧪 Other Projects
+## 🧪 Other Own Projects & CLI Tools
 
 ### 🔹 BareAPI
 **Schema-driven JSON API platform (Symfony + PostgreSQL)**
 
-BareAPI explores **schema-first APIs**, **versioned JSON objects**, and
-**long-term data evolution**.
-
-It originated as an R&D effort around schema-driven metastores and grew into
-a functional platform.
-
-Maintained, but not my primary focus.
+Explores **schema-first APIs**, **versioned JSON objects**, and **long-term data evolution**. Originated as an R&D effort around schema-driven metastores and grew into a functional platform.
 
 ➡️ https://github.com/vojtabiberle/bareapi
 
-### 🔹 Taskfile
-**Simple task runner in Bash for all projects around the world**
+### 🔹 git-wt & repo-manager
+**Git workflow utilities in Bash**
 
-A minimal, portable task runner — just Bash, no dependencies. Define project tasks in a `Taskfile` and run them anywhere.
+- **git-wt** — Create, prepare, and switch into a Git worktree in a single command: https://github.com/vojtabiberle/git-wt
+- **repo-manager** — Lightweight CLI for managing multiple Git repositories: https://github.com/vojtabiberle/repo-manager
 
-➡️ https://github.com/vojtabiberle/Taskfile
+### 🔹 Taskfile, maker & docker-images
+**Portable dev-env and container tooling**
 
-### 🔹 maker
-**Bunch of tools for easy Docker development**
+- **Taskfile** — Minimal, dependency-free Bash task runner: https://github.com/vojtabiberle/Taskfile
+- **maker** — Makefile-based tooling for local Docker workflows: https://github.com/vojtabiberle/maker
+- **docker-images** — Opinionated Alpine-based images for PHP, MariaDB, and more: https://github.com/vojtabiberle/docker-images
 
-Makefile-based tooling for local Docker workflows — spin up, tear down, and manage dev environments without friction.
+### 🔹 Hardware & Desktop Utilities
+- **framework-charge-limit** — KDE Plasma 6 widget for Framework Laptop battery charge limits: https://github.com/vojtabiberle/framework-charge-limit
+- **pwnagotchi-wifi-manager** — Experimental Wi-Fi role manager and USB/IP display setup: https://github.com/vojtabiberle/pwnagotchi-wifi-manager
+- **web-archive-downloader** — Download snapshots from the Wayback Machine: https://github.com/vojtabiberle/web-archive-downloader
 
-➡️ https://github.com/vojtabiberle/maker
+---
 
-### 🔹 docker-images
-**Opinionated Docker images built the way I use Docker**
+## 🤝 Forks & Open-Source Contributions
 
-Alpine-based images for PHP/Apache, MariaDB, Laravel, and more — small, predictable, and production-oriented.
-
-➡️ https://github.com/vojtabiberle/docker-images
-
-### 🔹 git-wt
-**Git worktree helper — create, navigate, and manage worktrees from a single command**
-
-A Bash utility that wraps `git worktree` with automatic directory switching, configurable setup commands, and smart branch detection. One command to create a worktree and cd into it.
-
-➡️ https://github.com/vojtabiberle/git-wt
-
-### 🔹 web-archive-downloader
-**Download snapshots from the Wayback Machine**
-
-➡️ https://github.com/vojtabiberle/web-archive-downloader
+- **ccbot (heavily modified fork, no longer active)** — Substantially rewritten Telegram ↔ tmux bridge (`1 topic = 1 window = 1 session`) for Claude Code sessions: https://github.com/vojtabiberle/ccbot
+- Contributions and PRs to tools in the AI agent & terminal ecosystem (e.g. **zj-radar**, **pohunek**).
 
 ---
 
 ## 🧠 What I Care About
 
+- Agentic engineering — structured workflows (`SPEC → TASKS → AGENTS → TESTS → REVIEWS`), sandboxing, and E2E verification
 - Schema-first design & explicit contracts
-- Evolvable data models
-- CLI-first developer experience
-- Reproducibility over click-ops
-- Practical AI tooling (not hype)
-- Self-hosting & homelab (Proxmox, Docker, GitOps)
-- Open-source with long-term vision
+- Evolvable data models & data pipelines
+- CLI-first developer experience & reproducibility over click-ops
+- Self-hosting & homelab (Proxmox, Docker/Podman, Linux)
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages**
-- PHP, Go, Bash, TypeScript, Python
+- PHP, Go, Python, Bash, TypeScript
 
 **Backend & Data**
 - Symfony, Doctrine
-- PostgreSQL, Snowflake, BigQuery
-- JSON Schema, migrations, validation
+- PostgreSQL, Snowflake, BigQuery, Supabase, Elasticsearch
+- JSON Schema, migrations, validation, MCP servers
 
 **DevOps & Infra**
-- Docker, Compose, GitHub Actions
-- Proxmox, self-hosting, GitOps
-- Reverse proxies, VPNs
+- Docker, Podman, GitHub Actions, GitLab CI
+- Proxmox, self-hosting, Linux (KDE Plasma)
 
 ---
 
 ## 📌 Current Focus
 
-- **AgentBox** — safe, containerized execution for AI coding agents
-- **ccbot** — Telegram-driven interface for Claude Code sessions
-- MCP tooling & agent orchestration
-- Proxmox homelab — self-hosted infra for dev and AI workloads
+- **AgentBox** & **coding-worker** — safe containerized execution and MCP orchestration for AI coding agents
+- Data platform architecture & AI integrations at **Keboola**
 - Schema evolution & CLI developer ergonomics
 
 ---
 
 ## 📫 Contact & Links
 
-- 🌐 Website: https://vojta.biberle.cz
+- 🌐 Website & Blog (CZ/EN): https://vojta.biberle.cz
+- 💼 LinkedIn: https://www.linkedin.com/in/vojtabiberle/
+- 🐦 X (Twitter): https://x.com/vojtabiberle
+- 🧵 Threads: https://www.threads.com/@vojtabiberle
+- 📝 dev.to: https://dev.to/vojtabiberle
 - 🐙 GitHub: https://github.com/vojtabiberle
 - 🦊 GitLab: https://gitlab.com/vojtabiberle
-
-PRs and discussions welcome — especially around DX, tooling, and architecture.
-
----
-
-## ⚠️ Notes
-
-These are real-world tools, not tutorials. Some projects are experimental or evolving.
-
